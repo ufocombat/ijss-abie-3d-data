@@ -16,13 +16,13 @@ Both examples use the same square prism with width and height $a=H=0.1$ m. The m
 
 The lower base $\Gamma_1$ is clamped, and all four lateral faces $\Gamma_3$–$\Gamma_6$ are traction-free. A prescribed normal pressure acts on the upper base $\Gamma_2$. Its amplitude is $p=p_0[1-2(y_1^2+y_2^2)]$, where $p_0=32.6\,\mathrm{kPa}$. It is largest at the center and vanishes at the corners. The unknown boundary fields are the reaction traction on the lower base and the displacement on the upper base and lateral faces.
 
-![Direct problem schematic showing the prescribed downward pressure, traction-free lateral faces, and clamped lower base](images/direct_problem.png)
+![Direct problem schematic showing the prescribed downward pressure, traction-free lateral faces, and clamped lower base](images/direct_problem.svg)
 
 ### Inverse problem
 
 The upper base $\Gamma_2$ is inaccessible. The inputs are the observed displacement on each lateral face, the known zero lateral traction, and the clamp condition on $\Gamma_1$. The unknowns are displacement and traction on the upper base and the reaction traction on the lower base.
 
-![Inverse problem schematic showing the inaccessible upper base, observation faces, and clamped lower base](images/inverse_problem.png)
+![Inverse problem schematic showing the inaccessible upper base, observation faces, and clamped lower base](images/inverse_problem.svg)
 
 ## Model and units
 
