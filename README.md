@@ -2,6 +2,8 @@
 
 [Download the complete dataset](./ijss-abie-3d-data.zip). The paths below are relative to the extracted `Research_Data` directory.
 
+[Browse the figures as SVG images](./figures_svg/).
+
 Alexander O. Vatulyan and Viacheslav M. Shamshin
 
 Associated manuscript — *Analysis of direct and inverse problems in time-harmonic anisotropic elasticity using alternative boundary integral equations of the first kind*.
@@ -32,16 +34,16 @@ Displacement columns use nanometres (`nm`) or micrometres (`um`). Traction colum
 
 ## Figure data
 
-| File in `figures/` | Contents |
-|---|---|
-| `figure_01_characteristic_sheets.csv` and `figure_01_characteristic_sheets.npz` | The same three real characteristic sheets, ordered from outer to inner. The CSV gives the direction angles in radians, Cartesian coordinates $\boldsymbol{\kappa}=a\boldsymbol{\alpha}$, and the Christoffel eigenvalue divided by $C_*$. The NPZ preserves the angular grids and arrays used for plotting. |
-| `figure_02_profiles.csv` | The three traction components on the central line of the clamped base ($x_2=a/4$, $x_3=0$, and $\lvert x_1\rvert\leq 0.45a$). The reference is the graded $28^3$ Q2 finite element result. |
-| `figure_03_profiles.csv` | The three displacement components along $x_2=a/4$ on the upper base. The reference is the graded $28^3$ Q2 finite element result. |
-| `figure_04_profiles.csv` | Displacement profiles on faces 3 and 4 at $x_2=a/4$, indexed by $y_3$. The reference is the graded $28^3$ Q2 finite element result. |
-| `figure_05_profiles.csv` | Displacement profiles on faces 5 and 6 at $x_1=a/4$, indexed by $y_3$. The reference is the graded $28^3$ Q2 finite element result. |
-| `figure_06_singular_values.csv` | The 542 direct and 75 inverse singular values in descending order. Each series is divided by its own $s_1$ for the figure. The `last_retained` flag marks the final direction retained in each panel. |
-| `figure_07_profiles.csv` | Reconstructed and reference displacements on the upper base along $x_2=a/4$, without added noise and with $N_p=4$. The reference is the uniform $16^3$ Q2 finite element result. |
-| `figure_08_profiles.csv` | Reconstructed tractions and the prescribed reference load on the same line as Figure 7, in MPa. |
+| File in `figures/` | Contents | Figure |
+|---|---|---|
+| `figure_01_characteristic_sheets.csv` and `figure_01_characteristic_sheets.npz` | The same three real characteristic sheets, ordered from outer to inner. The CSV gives the direction angles in radians, Cartesian coordinates $\boldsymbol{\kappa}=a\boldsymbol{\alpha}$, and the Christoffel eigenvalue divided by $C_*$. The NPZ preserves the angular grids and arrays used for plotting. | [Figure 1 (SVG)](figures_svg/figure_01_characteristic_sheets.svg) |
+| `figure_02_profiles.csv` | The three traction components on the central line of the clamped base ($x_2=a/4$, $x_3=0$, and $\lvert x_1\rvert\leq 0.45a$). The reference is the graded $28^3$ Q2 finite element result. | [Figure 2 (SVG)](figures_svg/figure_02_clamped_base_tractions.svg) |
+| `figure_03_profiles.csv` | The three displacement components along $x_2=a/4$ on the upper base. The reference is the graded $28^3$ Q2 finite element result. | [Figure 3 (SVG)](figures_svg/figure_03_upper_base_displacements.svg) |
+| `figure_04_profiles.csv` | Displacement profiles on faces 3 and 4 at $x_2=a/4$, indexed by $y_3$. The reference is the graded $28^3$ Q2 finite element result. | [Figure 4 (SVG)](figures_svg/figure_04_displacements_x1_faces.svg) |
+| `figure_05_profiles.csv` | Displacement profiles on faces 5 and 6 at $x_1=a/4$, indexed by $y_3$. The reference is the graded $28^3$ Q2 finite element result. | [Figure 5 (SVG)](figures_svg/figure_05_displacements_x2_faces.svg) |
+| `figure_06_singular_values.csv` | The 542 direct and 75 inverse singular values in descending order. Each series is divided by its own $s_1$ for the figure. The `last_retained` flag marks the final direction retained in each panel. | [Figure 6 (SVG)](figures_svg/figure_06_singular_values.svg) |
+| `figure_07_profiles.csv` | Reconstructed and reference displacements on the upper base along $x_2=a/4$, without added noise and with $N_p=4$. The reference is the uniform $16^3$ Q2 finite element result. | [Figure 7 (SVG)](figures_svg/figure_07_reconstructed_displacements.svg) |
+| `figure_08_profiles.csv` | Reconstructed tractions and the prescribed reference load on the same line as Figure 7, in MPa. | [Figure 8 (SVG)](figures_svg/figure_08_reconstructed_tractions.svg) |
 
 In the profile files, `reference_*` defines the solid lines and `abie_*` gives the alternative boundary integral equation solution on the same coordinates. Plot circles at rows with `abie_marker=1`.
 
