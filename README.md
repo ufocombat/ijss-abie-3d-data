@@ -8,6 +8,22 @@ Associated manuscript — *Analysis of direct and inverse problems in time-harmo
 
 These data accompany Figures 1–8 and the numerical comparison tables. Figure and table numbers in the filenames follow the submission PDF. Tables 3, 5 and 6 in that PDF correspond to Tables 2, 4 and 5 in the Markdown manuscript. The CSV files use UTF-8, a comma as the field separator, and a decimal point. Numerical values are stored at the precision of the calculations. The manuscript rounds them for presentation.
 
+## Problem setup
+
+Both examples use the same square prism with width and height $a=H=0.1$ m. The material is homogeneous and orthotropic, with no transverse isotropy. The prism undergoes time-harmonic vibrations. Its lower and upper bases are $\Gamma_1$ and $\Gamma_2$, respectively. The displacement vector is $\mathbf{u}$, and $\mathbf{t}$ is the traction vector defined using the outward normal.
+
+### Direct problem
+
+The lower base $\Gamma_1$ is clamped, and all four lateral faces $\Gamma_3$–$\Gamma_6$ are traction-free. A prescribed normal pressure acts on the upper base $\Gamma_2$. Its amplitude is $p=p_0[1-2(y_1^2+y_2^2)]$, where $p_0=32.6\,\mathrm{kPa}$. It is largest at the center and vanishes at the corners. The unknown boundary fields are the reaction traction on the lower base and the displacement on the upper base and lateral faces.
+
+![Direct problem schematic showing the prescribed downward pressure, traction-free lateral faces, and clamped lower base](images/direct_problem.png)
+
+### Inverse problem
+
+The upper base $\Gamma_2$ is inaccessible. The inputs are the observed displacement on each lateral face, the known zero lateral traction, and the clamp condition on $\Gamma_1$. The unknowns are displacement and traction on the upper base and the reaction traction on the lower base.
+
+![Inverse problem schematic showing the inaccessible upper base, observation faces, and clamped lower base](images/inverse_problem.png)
+
 ## Model and units
 
 `model_parameters.json` gives the prism dimensions, stiffness matrix in the article coordinate system, pressure, nondimensional frequency, and reference meshes. The prism has width and height $a=0.1$ m. Its normalized coordinates are $y_1=x_1/a$, $y_2=x_2/a$, and $y_3=x_3/a-1/2$. The six faces are numbered as in the manuscript. Face 1 is clamped, face 2 carries the normal pressure, faces 3 and 4 are at $x_1=-a/2$ and $x_1=a/2$, and faces 5 and 6 are at $x_2=-a/2$ and $x_2=a/2$.
